@@ -4,7 +4,7 @@ The Basic Search will find the input text inside the "Title" and "Description" c
 
 # Filter
 This feature enables to have custom filtering. <br> 
-Note that you can insert more filters and they will work on top of each other. You can eliminate one filter at the time or reset all the filter at once.
+Note that you can insert more filters and they will work on top of each other. You can eliminate one filter at the time or reset all the filters at once.
 ### Step 1
 Choose the attribute you want to apply the filter to. You will find a dropdown menu with all the available options for that specific dataset.
 Note that depending on the type of the attribute the filter value type will change. For example the attributes: `Source State` and `Open Data Hub State` are boolean and accept `true `and `false `values. `Edited` is a date. `Languages `and `PublishedOn `are arrays and so on. 
