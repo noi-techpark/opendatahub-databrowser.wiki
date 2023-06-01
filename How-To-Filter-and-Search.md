@@ -2,18 +2,18 @@ This feature enables you to perform targeted searches within specific columns, s
 By providing this convenient access to filters within each column of the table view, we aim to streamline your data exploration process and make it easier for you to find the information you need efficiently.
 
 # Where to access the filters
-To use the filters, simply navigate to the column header in the table view that corresponds to the data you want to search. You will notice a small dropdown arrow next to the column header, indicating the availability of filters. Clicking on the dropdown arrow will open a dialog box where you can define your filter criteria and basic search. This allows you to quickly search and narrow down the data based on the values present in that particular column.
-Furthermore, you can access the filtering dialog box by clicking on the green arrow on the bottom rich of your screen.
+To use the filters, simply navigate to the column header in the table view that corresponds to the data you want to search. You will notice a small dropdown arrow next to the column header, indicating the availability of filters. Clicking on the dropdown arrow will open a dialog box where you can define your filter criteria and basic search. This allows you to quickly search and narrow down the data based on the values present in that particular column. <br>
+Furthermore, you can access the filtering dialog box by clicking on the green arrow on the bottom right of your screen.
 
 You can select the filter operator (such as equal to, contains, etc.) and enter the filter value directly within the filter menu. Once you apply the filter, the table view will instantly update to display only the rows that match your specified criteria.
 
 ![databrowser_filter_1](https://github.com/noi-techpark/it.bz.opendatahub.databrowser/assets/101118017/6a0edfe7-e673-4f23-bf12-d145c104ef37)
 
 # Basic Search
-The basic search filter is a simple and convenient way to search for specific text within the "Title" and "Description" columns of your data. It allows you to quickly find records that contain the input text you provide.
+The basic search is a simple and convenient way to search for specific text within the "Title" and "Description" columns of your data. It allows you to quickly find records that contain the input text you provide.
 It searches for an exact match or even partial matches within the text. 
-The basic search filter is designed to provide a quick way to find relevant information without the need for complex filter configurations.
-It's important to note that the basic search filter is different from the advanced filter options, which allow for more precise and customizable filtering based on various criteria.
+The basic search is designed to provide a quick way to find relevant information without the need for complex filter configurations.
+It's important to note that the basic search is different from the advanced filter options, which allow for more precise and customizable filtering based on various criteria.
 
 ![odh_filters_2](https://github.com/noi-techpark/it.bz.opendatahub.databrowser/assets/101118017/0ecb5f48-6de8-420a-9604-85dab2e74768)
 
