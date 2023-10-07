@@ -33,6 +33,7 @@ Choose the attribute you want to apply the filter to. You will find a dropdown m
 Once you've selected the attribute, you can choose from a variety of operators to define the filter condition:
 * **equal to**: All the entries with a 100% match
 * **not equal to**: All the entries that have NOT a 100% match
+* **like**: All the entries whose text contain the search term (match must not be 100%, meaning that the search term can be located anywhere in the text)
 * **greater than**: All the entries with a greater value than the input value, can also be applied to text (a is greater than b)
 * **greater or equal**: All the entries with a greater value or are equal to the input value, can also be applied to text (a is greater than b)
 * **less than**: All the entries with a lesser value than the input value, can also be applied to text (b is less than a)
@@ -42,6 +43,7 @@ Once you've selected the attribute, you can choose from a variety of operators t
 Can only be used if the attribute chosen is an array:
 * **includes**: All entries with a 100% match inside an instance of the array
 * **not includes**: All the entries that have NOT a 100% match inside an instance of the array
+* **likein**: All the entries that contain the search term (match must not be 100%, meaning that the search term can be located anywhere in the text of the entries)
 ### Step 3 - Insert the filter value
 After selecting the operator, you can input the value that you want to use as the filter criterion. This value can be a specific text, a number, a date, or any other relevant data depending on the selected attribute.
 
