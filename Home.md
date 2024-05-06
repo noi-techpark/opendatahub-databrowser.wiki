@@ -1,3 +1,2 @@
-Welcome to the it.bz.opendatahub.databrowser wiki!
-
-* [How To Filter and Search](https://github.com/noi-techpark/it.bz.opendatahub.databrowser/wiki/How-To-Filter-and-Search)
+All Guides & Articles can be found in our central GitHub-Wiki.   
+Data-Browser section: https://github.com/noi-techpark/odh-docs/wiki/Data-Browser
